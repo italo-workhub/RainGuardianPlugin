@@ -1,0 +1,11 @@
+name: RainGuardian
+version: '1.0-SNAPSHOT'
+main: br.com.rainGuardian.RainGuardian
+api-version: '1.21'
+author: Devotus
+commands:
+  limpar:
+    description: "Limpar tempestades e trovões."
+    usage: /limpar
+    permission: rainguardian.limpar #Permissão para limpar
+
